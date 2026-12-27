@@ -10,9 +10,9 @@ This repository contains my learning journey, practical exercises, assignments, 
 |---|---|---|
 | Week 1 | Python Fundamentals | Completed |
 | Week 2 | NumPy, Pandas and Data Cleaning | Completed |
-| Week 3 | To be updated | Upcoming |
-| Week 4 | To be updated | Upcoming |
-| Week 5 | To be updated | Upcoming |
+| Week 3 | Data Visualization, EDA, and Math Essentials  | Completed |
+| Week 4 | Machine Learning Basics and Linear Regression (Mini Project)  | Completed|
+| Week 5 | Logistic Regression and Classification Metrics |Completed |
 | Week 6 | To be updated | Upcoming |
 | Week 7 | To be updated | Upcoming |
 | Week 8 | To be updated | Upcoming |
