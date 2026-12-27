@@ -25,7 +25,10 @@ This repository contains my learning journey, practical exercises, assignments, 
 
 - `Week-1/` – Python fundamentals and practice.
 - `Week-2/` – NumPy, Pandas, and customer dataset cleaning.
-- `Week-3/` to `Week-12/` – Future weekly internship work.
+- `Week-3/` – Data Visualization, EDA, and Math Essentials
+-  `Week-4/`- Machine Learning Basics and Linear Regression (Mini Project) 
+-  `Week-5/`- Logistic Regression and Classification Metrics
+-  `Week-6/`- to `Week-12/` – Future weekly internship work.
 
 ## Tools and Technologies
 
